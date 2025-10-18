@@ -1,0 +1,56 @@
+/* ---- 💫 https://github.com/JaKooLit 💫 ---- */
+/* Clipboard Config - Clipboard */
+
+@import "~/.config/rofi/config.rasi"  
+
+/* ---- Window ---- */
+window {
+  width: 650px;
+  height: 600px;
+}
+
+/* ---- Mainbox ---- */
+mainbox {
+  children:
+    [ "inputbar", "message", "listview"];
+  padding: 8px;
+}
+
+/* ---- Entry ---- */
+entry {
+  width: inherit;
+  placeholder: " 📋 Search Clipboard ";
+}
+
+/* ---- Listview ---- */
+listview {
+  columns: 1;
+  lines: 5;
+  fixed-height: false;
+  spacing: 6px;
+  cycle: true;
+  scrollbar: true;
+}
+
+/* ---- Elements ---- */
+element {
+  orientation: horizontal;
+  padding: 12px;
+  spacing: 12px;
+  border-radius: 8px;
+}
+
+element-icon {
+  size: 70px;
+  border-radius: 4px;
+}
+
+element-text {
+  horizontal-align: 0.0;
+  vertical-align: 0.5;
+  margin: 0px;
+  padding: 0px;
+  font: "sans 11";
+  markup: true;
+  width: 100%;
+}
